@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\bin\Debug\net9.0\ToDOApp.exe
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\bin\Debug\net9.0\ToDOApp.deps.json
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\bin\Debug\net9.0\ToDOApp.runtimeconfig.json
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\bin\Debug\net9.0\ToDOApp.dll
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\bin\Debug\net9.0\ToDOApp.pdb
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.dll
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\refint\ToDOApp.dll
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.pdb
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ToDOApp.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\ToDoApp\ToDOApp\obj\Debug\net9.0\ref\ToDOApp.dll
